@@ -1,0 +1,8 @@
+# Executar todos os testes
+pytest tests/test_*_model.py -v
+
+# Executar testes de um modelo específico
+pytest tests/test_user_model.py -v
+pytest tests/test_author_model.py -v
+pytest tests/test_book_model.py -v
+pytest tests/test_loan_model.py -v
